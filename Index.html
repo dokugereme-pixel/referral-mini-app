@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Referral & Earn</title>
+</head>
+
+<body>
+
+<h1>💰 Referral & Earn</h1>
+
+<h2>Balance</h2>
+<p id="balance">$0.00 USDT</p>
+
+<h2>👥 Referrals</h2>
+<p id="referrals">0</p>
+
+<button onclick="invite()">🔗 Invite Friends</button>
+
+<button onclick="verify()">✅ Verify Channels</button>
+
+<button onclick="withdraw()">💸 Withdraw</button>
+
+<h3>Required Channels</h3>
+
+<p>📢 <a href="https://t.me/markbet7">Join @markbet7</a></p>
+
+<p>📢 <a href="https://t.me/frrree7">Join @frrree7</a></p>
+
+<p>📢 <a href="https://t.me/Ethio_Free_internet77">
+Join @Ethio_Free_internet77
+</a></p>
+
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+<script>
+
+const tg = window.Telegram.WebApp;
+
+tg.expand();
+
+function invite() {
+
+    const username = "YOUR_BOT_USERNAME";
+
+    const link =
+        "https://t.me/" + username +
+        "?start=" + tg.initDataUnsafe.user.id;
+
+    navigator.clipboard.writeText(link);
+
+    tg.showAlert("Referral link copied! 🔗");
+}
+
+function verify() {
+
+    tg.showAlert(
+        "Please join all 3 channels first, then press VERIFY."
+    );
+
+}
+
+function withdraw() {
+
+    tg.showAlert(
+        "Minimum withdrawal is $7 USDT."
+    );
+
+}
+
+</script>
+
+</body>
+</html>
